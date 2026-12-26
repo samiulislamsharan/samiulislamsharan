@@ -6,6 +6,8 @@ on:
       - master
   schedule:
     - cron: "0 0 * * *"
+# two runs at once both commit devcard.png and one fails with a 409
+concurrency: daily-devcard
 jobs:
   devcard:
     runs-on: ubuntu-latest
