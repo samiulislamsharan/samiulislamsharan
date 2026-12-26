@@ -13,7 +13,8 @@ jobs:
       contents: write
     steps:
       - name: devcard
-        uses: dailydotdev/action-devcard@3.0.0
+        uses: dailydotdev/action-devcard@3.2.1
         with:
-          user_id: ${{ secrets.USER_ID }}
+          user_id: xG3mS2EtkmdzifRsBXtBy # public ID, also in the DevCard URL
+          type: wide
           commit_message: "chore: update ${filename}"
