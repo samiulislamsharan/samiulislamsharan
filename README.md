@@ -1,50 +1,79 @@
-# I'm Samiul Islam, a Full-Stack Laravel Developer from Bangladesh
+<div align="center">
+
+# Samiul Islam
+
+**Software Engineer building web apps with Laravel and Vue.js**
+
+Dhaka, Bangladesh · Mohasagor IT Solutions Ltd.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF2D20?style=flat-square)](https://samiulislamsharan.github.io/gsap-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/samiulislamsharan/)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=flat-square)](https://www.facebook.com/samiulsharan.s)
+[![Instagram](https://img.shields.io/badge/Instagram-C13584?style=flat-square)](https://www.instagram.com/samiulislamsharan/)
+[![Linktree](https://img.shields.io/badge/Linktree-28734A?style=flat-square)](https://linktr.ee/samiulislamsharan)
+
+</div>
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/samiulislamsharan/php-switch">php-switch</a></h3>
+      <p>Install, switch and remove PHP versions with one command on Windows, Linux and macOS.</p>
+      <p><code>PowerShell</code> <code>Shell</code></p>
+      <p><a href="https://github.com/samiulislamsharan/php-switch/releases/latest">Latest release</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/samiulislamsharan/thunderobot-monitor-control">ThundeRobot Monitor Control</a></h3>
+      <p>Windows desktop app and phone remote that control a ThundeRobot gaming monitor without its joystick menu.</p>
+      <p><code>Tauri</code> <code>Rust</code> <code>Vue.js</code></p>
+      <p><a href="https://github.com/samiulislamsharan/thunderobot-monitor-control/releases/latest">Latest release</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/samiulislamsharan/facebook-product-catalogue-visualizer">Product Catalogue Visualizer</a></h3>
+      <p>Browse and filter Facebook and Google product feeds in the browser. Nothing is uploaded to a server.</p>
+      <p><code>JavaScript</code> <code>HTML</code></p>
+      <p><a href="https://samiulislamsharan.github.io/facebook-product-catalogue-visualizer/">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/samiulislamsharan/JobSphere">JobSphere</a></h3>
+      <p>Open-source job portal built with Laravel 10.</p>
+      <p><code>Laravel</code> <code>Blade</code> <code>MySQL</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/samiulislamsharan/MultiCart">MultiCart</a></h3>
+      <p>E-commerce platform with a storefront, an admin panel and Swagger API documentation.</p>
+      <p><code>Laravel</code> <code>Vue.js</code> <code>MySQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/samiulislamsharan/QuirkCart">QuirkCart</a></h3>
+      <p>E-commerce web app with a Laravel backend and a Vue.js front end, joined by Inertia.js.</p>
+      <p><code>Laravel</code> <code>Inertia.js</code> <code>Vue.js</code></p>
+    </td>
+  </tr>
+</table>
+
+## Tech stack
+
+<img src="https://skillicons.dev/icons?i=php,laravel,vue,js,tailwind,bootstrap,sass,jquery,mysql,firebase,git,github,rust,tauri,powershell,bash&theme=dark&perline=8" alt="PHP, Laravel, Vue.js, JavaScript, Tailwind CSS, Bootstrap, Sass, jQuery, MySQL, Firebase, Git, GitHub, Rust, Tauri, PowerShell, Bash">
+
+**Also worked with:** Python, Java, Kotlin, C, C++, R, Android Studio, Figma, Photoshop, Illustrator, Adobe XD, Blender
+
+## Activity
+
+<img src="https://streak-stats.demolab.com/?user=samiulislamsharan&theme=transparent&hide_border=true&hide_current_streak=true&disable_animations=true" alt="Total GitHub contributions and longest streak">
+
+<a href="https://app.daily.dev/zirconium95"><img src="https://api.daily.dev/devcards/v2/xG3mS2EtkmdzifRsBXtBy.png?type=wide&r=a7j" width="495" alt="Samiul Islam's daily.dev DevCard"></a>
 
 ---
 
-## 📊 GitHub Stats
+<div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=samiulislamsharan&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
+If my work helped you, you can [support me on Ko-fi](https://ko-fi.com/samiulislamsharan).
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=samiulislamsharan&theme=dark&hide_border=false)
-
-### My DevCard
-<a href="https://app.daily.dev/zirconium95"><img src="https://api.daily.dev/devcards/v2/xG3mS2EtkmdzifRsBXtBy.png?type=wide&r=a7j" width="652" alt="Samiul Islam's Dev Card"/></a>
-
-### 🔗 Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samiulislamsharan/) [![Facebook](https://img.shields.io/badge/facebook-%231877F2.svg?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/samiulsharan.s) [![Instagram](https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/samiulislamsharan/) [![Linktree](https://img.shields.io/badge/linktree-1de9b6?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/samiulislamsharan)
-
-### 🕸️ Web Technologies
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### 🎚️ Version Control Systems
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-### 🛢️ Database Management System
-
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-
-### 📱 Mobile Development
-
-![Android Studio](https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-
-### </> Programming Languages
-
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-
-### 🎨 Design Tools
-
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe XD](https://img.shields.io/badge/adobe%20xd-%23FF26BE.svg?style=for-the-badge&logo=adobe%20xd&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-
-### 🔝 Top Contributed Repo
-
-![](https://github-contributor-stats.vercel.app/api?username=samiulislamsharan&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=samiulislamsharan&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### 💰 You can help me by Donating
-
-[![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/samiulislamsharan)
+</div>
